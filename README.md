@@ -107,7 +107,7 @@ Our mission is to build a sustainable and supportive environment where creativit
 <table align="center">
   <tr>
     <td align="center" width="140">
-      <img src="https://ik.imagekit.io/gaminggridin/TEAM/donyi.png?tr=f-auto,w-120,q-70" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/donyi.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Dr Fantastic</strong><br />
       <sub>Founder & Owner</sub>
     </td>
@@ -153,11 +153,6 @@ Our mission is to build a sustainable and supportive environment where creativit
       <img src="/assets/Team/acephoenix.jpg" width="120" style="border-radius:50%"><br />
       <strong>Ace Phoenix</strong><br />
       <sub>Senior Moderator</sub>
-    </td>
-    <td align="center" width="140">
-      <img src="/assets/Team/prodesigner.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Pro Designer</strong><br />
-      <sub>Thumbnail Designer</sub>
     </td>
   </tr>
 </table>
