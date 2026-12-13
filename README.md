@@ -112,22 +112,22 @@ Our mission is to build a sustainable and supportive environment where creativit
       <sub>Founder & Owner</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/kenoz.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/kenoz.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Kenoz</strong><br />
       <sub>Co-Owner</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/mysterious.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/mysterious.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Mysterious</strong><br />
       <sub>Manager</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/tomodachi.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/tomodachi.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Tomodachi</strong><br />
       <sub>Manager</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/tester.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM//tester.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Tester</strong><br />
       <sub>Manager</sub>
     </td>
@@ -135,24 +135,24 @@ Our mission is to build a sustainable and supportive environment where creativit
 
   <tr>
     <td align="center" width="140">
-      <img src="/assets/Team/braindead.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/braindead.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Braindead</strong><br />
       <sub>Planner & Strategist</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/omiii.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/ace.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Ace Phoenix</strong><br />
+      <sub>Admin</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/omiii.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Omiii</strong><br />
       <sub>Podcast Host</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Team/motrx.png" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/TEAM/motrx.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Motrx</strong><br />
       <sub>Editor</sub>
-    </td>
-    <td align="center" width="140">
-      <img src="/assets/Team/acephoenix.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Ace Phoenix</strong><br />
-      <sub>Senior Moderator</sub>
     </td>
   </tr>
 </table>
@@ -166,46 +166,97 @@ Our mission is to build a sustainable and supportive environment where creativit
 <table align="center">
   <tr>
     <td align="center" width="140">
-      <img src="/assets/Partners/nexusgamesindia.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Nexus Game India</strong><br />
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/s&binteractive.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Sen and Bhakta Interactive</strong><br />
       <sub>Game Studio</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Partners/osensstudio.jpg" width="120" style="border-radius:50%"><br />
-      <strong>O-Sens Studio</strong><br />
-      <sub>Game Studio</sub>
-    </td>
-    <td align="center" width="140">
-      <img src="/assets/Partners/elyndorinteractive.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Elyndor Interactive</strong><br />
-      <sub>Game Studio</sub>
-    </td>
-    <td align="center" width="140">
-      <img src="/assets/Partners/jabszstudio.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Jabsz Studios</strong><br />
-      <sub>Game Publisher</sub>
-    </td>
-    <td align="center" width="140">
-      <img src="/assets/Partners/goldenphoenixstudio.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/goldenphoenixstudio.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Golden Phoenix Studio</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/bornmonkie.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Born Monkie</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/glassjarinteractive.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Glassjar Interactive</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/wingbladestudio.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Wingblade Studio</strong><br />
       <sub>Game Studio</sub>
     </td>
   </tr>
 
   <tr>
     <td align="center" width="140">
-      <img src="/assets/Partners/infinityevolve.jpg" width="120" style="border-radius:50%"><br />
-      <strong>Infinity Evolve</strong><br />
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/dwarvenbrothers.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Dwarven Brothers</strong><br />
       <sub>Game Studio</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Partners/superhorizonstudios.jpg" width="120" style="border-radius:50%"><br />
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/jabszstudio.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Jabsz Studio</strong><br />
+      <sub>Game Publisher</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/Scoped.jpeg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Scoped.gg</strong><br />
+      <sub>LFG Platform</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/DeadLogics.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Dead Logics</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/RekaalGames.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Rekaal Games</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/Compilingshadersgames.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Compiling Shaders Games</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/elyndorinteractive.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Elyndor Interactive</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/superhorizonstudios.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
       <strong>Super Horizon Studios</strong><br />
       <sub>Game Studio</sub>
     </td>
     <td align="center" width="140">
-      <img src="/assets/Partners/2tellers.jpg" width="120" style="border-radius:50%"><br />
-      <strong>2 Tellers</strong><br />
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/IRGstudios.png?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>IRG Studios</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/CyberzoneGames.jpeg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Cyberzone Games</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/nexusgamesindia.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Nexus Games India</strong><br />
+      <sub>Game Studio</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://ik.imagekit.io/gaminggridin/PARTNERS/infinityevolve.jpg?tr=f-auto,q-70" width="120" style="border-radius:50%"><br />
+      <strong>Infinity Evolve</strong><br />
       <sub>Game Studio</sub>
     </td>
   </tr>
